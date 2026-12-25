@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "random-chunks",
+  "version": "${version}",
+  "name": "Random Chunks",
+  "description": "Walk into a chunk and everything the world generated there turns into one random block. A challenge for playing with friends.",
+  "authors": [
+    "Nav"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.randomchunks.RandomChunks"
+    ]
+  },
+  "mixins": [
+    "random-chunks.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "fabric-api": "*",
+    "minecraft": ">=26.3"
+  },
+  "icon": "assets/random-chunks/icon.png"
+}
