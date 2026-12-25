@@ -32,4 +32,10 @@ Use a new world for a new game.
 
 Needs Java 25. `./gradlew build` puts the mod in `build/libs`.
 
-MIT license, see [LICENSE.txt](LICENSE.txt).
+## More challenges
+
+This mod is part of [Panic's Challenges](https://github.com/navaneethkrishna30/panics-challenges), a modpack with all of them.
+
+## License
+
+[MIT](LICENSE.txt). You can freely use, copy, change and share this mod, also in your own mods, modpacks and videos. In return, credit it with a link to this repository: <https://github.com/navaneethkrishna30/random-chunks>. The license text has that link, so keep the text with every copy.
